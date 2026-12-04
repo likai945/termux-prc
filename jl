@@ -737,8 +737,8 @@
 170 d0 16:29 2024 Jun 18 Tue | nml eas brn 05min (paper_wiped)+1
 171 d0 20:33 2024 Jun 19 Wed | sft eas brn 05min null
 172 d0 22:24 2024 Jun 20 Thu | sft eas brn 09min null
-174 d1 16:26 2024 Jun 22 Sat | dry eas brn 05min _at_longmen
-175 d0 10:23 2024 Jun 23 Sun | nml eas brn 03min (_at_longmen)+1
+174 d1 16:26 2024 Jun 22 Sat | dry eas brn 05min paper_wiped_at_longmen
+175 d0 10:23 2024 Jun 23 Sun | nml eas brn 03min (paper_wiped_at_longmen)+1
 176 d0 23:23 2024 Jun 24 Mon | nml eas brn 08min null
 178 d1 15:51 2024 Jun 26 Wed | nml eas brn 13min paper_wiped
 179 d0 15:59 2024 Jun 27 Thu | nml eas brn 12min (paper_wiped)+1
@@ -1382,3 +1382,4 @@
 334 d3 00:05 2026 Nov 30 Mon | nml eas brn 08min null
 335 d0 01:02 2026 Dec 01 Tue | nml eas brn 06min null
 337 d1 00:06 2026 Dec 03 Thu | nml eas brn 11min null
+338 d0 23:40 2026 Dec 04 Fri | nml eas brn 09min null
